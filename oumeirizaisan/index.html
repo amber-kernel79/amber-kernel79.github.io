@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美日_欧美日全球生活方式观察_欧美日消费与文化图鉴</title>
+<meta name="description" content="欧美日聚焦欧美日三地生活方式、消费趋势与文化日常，提供欧美日城市观察、品牌榜单与实用指南，帮助你读懂欧美日差异。">
+<meta name="keywords" content="欧美日,欧美日生活方式,欧美日消费趋势,欧美日文化,欧美日观察">
+<meta name="author" content="欧美日">
+<meta property="og:title" content="欧美日｜欧美日全球生活方式观察">
+<meta property="og:description" content="读懂欧美日三地的生活方式、消费趋势与文化日常。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧美日",
+  "alternateName": "欧美日全球生活方式观察",
+  "url": "https://www.euusjp-observe.example/",
+  "description": "欧美日聚焦欧美日三地生活方式、消费趋势与文化日常，提供城市观察、品牌榜单与实用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "欧美日",
+    "logo": "https://www.euusjp-observe.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f7f8f;
+  --accent:#c9622d;
+  --ink:#18222e;
+  --muted:#5a6b7d;
+  --line:#dde5ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,34,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(47,127,143,.55);outline-offset:2px;border-radius:6px}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem .8rem;z-index:100}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.site-nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.site-nav a{
+  color:var(--ink);padding:.45rem .7rem;border-radius:8px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:#e8f0f9;color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f4e8c 0%,#2f7f8f 62%,#3f9a8a 100%);
+  color:#f4f8fc;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{margin-bottom:.5rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.16);padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#dfe9f4;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:10px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b4521f;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(6,20,36,.35);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ticker */
+.ticker{background:#122d4d;color:#c7d7ea;font-size:.86rem;padding:.55rem 0}
+.ticker-inner{display:flex;gap:1.6rem;overflow-x:auto;white-space:nowrap}
+.ticker b{color:#ffcf9a;font-weight:600}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.kicker{color:var(--brand-2);font-weight:700;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(24,34,46,.13)}
+.card figure{margin:0}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;background:#e8f0f9;color:var(--brand);
+  padding:.18rem .6rem;border-radius:999px;align-self:flex-start;
+}
+.card h3{margin:0;font-size:1.06rem}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+.meta{font-size:.8rem;color:#8a99a8;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  cursor:pointer;font-size:.9rem;color:var(--ink);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.filter-status{font-size:.85rem;color:var(--muted);margin-bottom:.8rem}
+
+/* list items */
+.list-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.list-card h3{font-size:1.02rem;margin-bottom:.35rem}
+.list-card p{font-size:.92rem;color:var(--muted);margin:0 0 .6rem}
+
+/* accordion */
+.acc{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.acc-btn:hover{background:#f3f8fc}
+.acc-btn .plus{color:var(--brand-2);font-weight:700;flex:none}
+.acc-panel{display:none;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.94rem}
+.acc-item.open .acc-panel{display:block}
+
+/* quote / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fa;color:var(--brand);font-weight:700}
+tbody tr:hover{background:#f7fbfe}
+td:first-child{font-weight:600}
+
+/* interact */
+.actions-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--muted);display:inline-flex;gap:.35rem;align-items:center;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini[data-on="true"]{background:#e8f0f9;border-color:var(--brand);color:var(--brand);font-weight:600}
+.mini.liked{color:var(--accent);border-color:var(--accent)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#16376b,#2f7f8f);
+  color:#eef5fb;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta p{color:#d3e3f2}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type=email]{
+  flex:1;min-width:12rem;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:10px;padding:.7rem .9rem;font-size:.92rem;
+}
+.cta input::placeholder{color:#c3d6e9}
+.form-msg{font-size:.86rem;margin-top:.5rem;color:#ffd8b0;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#122d4d;color:#bccede;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#bccede;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* modal & toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,22,34,.55);display:none;align-items:center;justify-content:center;z-index:80;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal .close{
+  float:right;border:0;background:#eef4fa;border-radius:8px;padding:.25rem .6rem;cursor:pointer;color:var(--ink);
+}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#18222e;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;border:0;border-radius:50%;width:46px;height:46px;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;width:100%;flex-direction:column;margin-left:0;padding:.4rem 0 .6rem;
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.6rem .8rem}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="欧美日 首页">欧美<span>日</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#observe">观察</a>
+      <a href="#cards">图鉴</a>
+      <a href="#table">对照</a>
+      <a href="#voices">声音</a>
+      <a href="#faq">问答</a>
+      <a href="#join">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">欧美日 · 三地生活方式与消费观察</span>
+        <h1 id="heroTitle">欧美日：在三地日常里找到可用的参照</h1>
+        <p>欧美日不是地理名词的简单并列，而是一种比较的方法。我们持续记录欧洲、美国、日本三地的生活方式、消费趋势与文化习惯，从城市的街道尺度、商圈的运营节奏，到家庭的采购方式与节庆安排，把零散的见闻整理成可以反复查阅的观察笔记。在这里，欧美日的差异被摊开讲清楚，共性也被标记出来，方便你在做选择时少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cards">进入欧美日图鉴</a>
+          <a class="btn btn-ghost" href="#observe">阅读本期观察</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=70" alt="欧美日城市街道与咖啡馆橱窗，展示欧洲、美国、日本三地常见的街角生活场景" width="1200" height="900" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="container ticker-inner">
+      <span><b>本期聚焦</b> 欧洲社区市集的周末人流</span>
+      <span><b>城市样本</b> 美国中小型城市的街区商业</span>
+      <span><b>日常器物</b> 日本便利店体系的三餐逻辑</span>
+      <span><b>数据观察</b> 三地家庭在生鲜上的支出结构</span>
+    </div>
+  </div>
+
+  <section id="observe" aria-labelledby="observeTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">01 / 观察</p>
+        <h2 id="observeTitle">欧美日的三条观察线：街道、货架与时间</h2>
+        <p>把欧美日放在同一张桌子上比较，最容易看见的不是差异本身，而是差异背后的机制。街道决定人的停留时长，货架决定家庭的选择成本，时间安排则决定一座城市在一天里的情绪起伏。以下三篇是本期欧美日观察的三条主线。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card" data-tag="欧洲">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="欧洲老城区步行街与街边面包店，体现欧洲城市街道的慢速节奏" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">欧洲</span>
+            <h3>慢速街区：欧洲城市的“可停留”策略</h3>
+            <p>欧洲许多城市把街道通行权向行人与自行车倾斜，商家的外摆面积随之扩大。观察欧美日三地，欧洲街区更强调步行连续性与店前停留，居民买菜、见面、办事集中在同一条街上完成。</p>
+            <div class="meta"><span>本期观察</span><span>阅读约4分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="美国">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=800&q=70" alt="美国郊区小镇的商业街区与停车场，呈现美国中小城市街区商业的布局方式" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">美国</span>
+            <h3>车轮上的商圈：美国中小城市如何做生意</h3>
+            <p>美国郊区商业高度依赖停车与动线设计，大型连锁与独立小店共生。欧美日对比里，美国的商业密度更低但单店面积更大，周末采购常与餐饮、娱乐打包完成。</p>
+            <div class="meta"><span>本期观察</span><span>阅读约5分钟</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="日本">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=800&q=70" alt="日本东京便利店与街边小店夜景，展示日本城市高频消费的日常节奏" width="800" height="500" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">日本</span>
+            <h3>高频小单：日本便利店的“时间管理”</h3>
+            <p>日本城市把一天切成细碎的时间段，便利店成为三餐与杂事的枢纽。在欧美日的日常效率比较里，日本胜在密度与时段覆盖，几乎每个街区都有可用的补给点。</p>
+            <div class="meta"><span>本期观察</span><span>阅读约4分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cards" aria-labelledby="cardsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">02 / 图鉴</p>
+        <h2 id="cardsTitle">欧美日图鉴：可筛选的生活方式条目</h2>
+        <p>下列条目按地域与主题整理，均可通过上方筛选与搜索快速定位。每一条都尽量给出可验证的场景、细节与使用建议，方便你在规划旅行、采购或内容选题时直接引用。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="筛选欧美日图鉴条目">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="欧洲" aria-pressed="false">欧洲</button>
+        <button class="chip" data-filter="美国" aria-pressed="false">美国</button>
+        <button class="chip" data-filter="日本" aria-pressed="false">日本</button>
+        <button class="chip" data-filter="消费" aria-pressed="false">消费趋势</button>
+        <div class="search-wrap">
+          <label class="skip" for="searchInput">搜索欧美日图鉴</label>
+          <input id="searchInput" type="search" placeholder="搜索：咖啡、市集、通勤…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">当前展示 8 条欧美日图鉴。</p>
+
+      <div class="grid grid-4" id="cardGrid">
+        <article class="card" data-tags="欧洲 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="欧洲街边咖啡馆的户外座位与手冲咖啡，记录欧洲咖啡文化的日常场景" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">欧洲 · 咖啡</span>
+            <h3>站立式咖啡馆</h3>
+            <p>欧洲多地的咖啡馆保留吧台站立消费传统，单价低、节奏快，是上班路上的常见选择。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="128">♥ 喜欢 <span>128</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美国 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=70" alt="美国超市生鲜货架与购物车，展示美国家庭周末集中采购生鲜的习惯" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">美国 · 采购</span>
+            <h3>周末大采购</h3>
+            <p>美国郊区家庭习惯一次买足一周食材，冰箱容量与冷冻分区成为厨房设计的重点。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="96">♥ 喜欢 <span>96</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日本 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=700&q=70" alt="日本便当与便利店冷柜，展示日本高频小单的餐饮消费方式" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">日本 · 餐饮</span>
+            <h3>便当与冷柜</h3>
+            <p>日本便利店以时段上新控制损耗，午间与晚间两次补货，便当成为效率与口味之间的折中。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="154">♥ 喜欢 <span>154</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="欧洲 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="欧洲周末农贸市集的果蔬摊与摊主，表现欧洲社区市集的邻里互动" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">欧洲 · 市集</span>
+            <h3>周末农贸市集</h3>
+            <p>欧洲社区市集既是采购点也是社交场，固定摊位与季节性农产品形成稳定的信任关系。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="87">♥ 喜欢 <span>87</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美国 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="美国大型购物中心的品牌店铺与宽敞通道，展示美国零售空间的尺度特点" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">美国 · 零售</span>
+            <h3>购物中心尺度</h3>
+            <p>美国零售空间以宽通道与大面积停车为特征，品牌以连锁集群方式完成一站式覆盖。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="73">♥ 喜欢 <span>73</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日本 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="日本共享办公空间里的远程工作场景，体现日本城市的通勤与工作节奏变化" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">日本 · 通勤</span>
+            <h3>精细化通勤</h3>
+            <p>日本轨道交通以分钟级准点组织城市节奏，站前商业与住宅、办公形成紧密的时间链条。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="119">♥ 喜欢 <span>119</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="欧洲 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="欧洲街角书店与阅读区的书架，呈现欧洲社区文化与独立书店的活力" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">欧洲 · 文化</span>
+            <h3>街角独立书店</h3>
+            <p>欧洲不少城市保留独立书店与社区活动空间的组合，书单选品与本地议题紧密相关。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="64">♥ 喜欢 <span>64</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美国 消费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="美国社区公园的户外活动与草坪，体现美国家庭周末休闲方式" width="700" height="460" loading="lazy" decoding="async">
+          </figure>
+          <div class="card-body">
+            <span class="tag">美国 · 休闲</span>
+            <h3>社区草坪社交</h3>
+            <p>美国社区公园承担大量周末活动，体育、野餐与邻里活动共享同一块开放绿地。</p>
+            <div class="actions-row">
+              <button class="mini" data-like data-count="81">♥ 喜欢 <span>81</span></button>
+              <button class="mini" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="table" aria-labelledby="tableTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">03 / 对照</p>
+        <h2 id="tableTitle">欧美日消费对照表：看清结构，再谈风格</h2>
+        <p>欧美日三地的差异很少体现在单一商品上，更多体现在购买频率、决策路径和服务预期。下面这张对照表按四个常用维度展开，适合作为内容策划或门店选址时的速查工具。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">欧美日三地消费习惯对照</caption>
+          <thead>
+            <tr><th scope="col">维度</th><th scope="col">欧洲</th><th scope="col">美国</th><th scope="col">日本</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>购买频率</td><td>中高频，社区市集与街边店补货</td><td>低频大量，周末集中采购</td><td>高频小单，便利店按时段补给</td></tr>
+            <tr><td>决策路径</td><td>熟人推荐与季节口碑影响大</td><td>品牌连锁与评价系统影响大</td><td>包装信息与限定款驱动明显</td></tr>
+            <tr><td>空间尺度</td><td>紧凑街区的步行连续</td><td>宽敞通道与停车配套</td><td>站前高密度小型店铺</td></tr>
+            <tr><td>服务预期</td><td>克制、有距离感但不失熟人感</td><td>效率优先，流程标准化</td><td>细致、标准化与礼貌表达并重</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><strong>3</strong><span>持续观察的地域</span></div>
+        <div class="stat"><strong>24</strong><span>年度城市样本</span></div>
+        <div class="stat"><strong>6</strong><span>主题观察线</span></div>
+        <div class="stat"><strong>2026</strong><span>欧美日观察年度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">04 / 声音</p>
+        <h2 id="voicesTitle">来自三地的现场记录与点评</h2>
+        <p>我们把长期在一线观察的成员与读者的记录整理成短评。欧美日的内容没有统一答案，重要的是把场景、原因和代价都写清楚，让读者自己判断。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="list-card">
+          <span class="tag">欧洲现场</span>
+          <h3>“市集的价格不便宜，但它省掉了我比价的时间”</h3>
+          <p>在荷兰南部的一个社区市集，摊主会直接说明今天的蔬菜来自哪片田。价格高于连锁超市一成左右，但省去了反复比价与挑选的精力。欧美日的消费差异里，这类“确定性溢价”经常被低估。</p>
+          <div class="actions-row">
+            <button class="mini" data-like data-count="52">♥ 喜欢 <span>52</span></button>
+            <button class="mini" data-copy data-url="#voices">复制链接</button>
+            <button class="mini" data-share>分享记录</button>
+          </div>
+        </article>
+
+        <article class="list-card">
+          <span class="tag">美国现场</span>
+          <h3>“郊区生活的成本，藏在车程里”</h3>
+          <p>美国中西部的连锁超市单店面积可观，但往返动线长，家庭常把采购与餐饮、加油合一。把欧美日放在一起看，美国的效率来自规模化，代价是对汽车的依赖。</p>
+          <div class="actions-row">
+            <button class="mini" data-like data-count="41">♥ 喜欢 <span>41</span></button>
+            <button class="mini" data-copy data-url="#voices">复制链接</button>
+            <button class="mini" data-share>分享记录</button>
+          </div>
+        </article>
+
+        <article class="list-card">
+          <span class="tag">日本现场</span>
+          <h3>“便当的保质期，是时间的刻度”</h3>
+          <p>日本便利店便当的生产与上架时间被精确管理，傍晚的折扣标签形成稳定的消费节律。欧美日三地中，日本最擅长把时间当作商品的一部分。</p>
+          <div class="actions-row">
+            <button class="mini" data-like data-count="66">♥ 喜欢 <span>66</span></button>
+            <button class="mini" data-copy data-url="#voices">复制链接</button>
+            <button class="mini" data-share>分享记录</button>
+          </div>
+        </article>
+
+        <article class="list-card">
+          <span class="tag">编辑点评</span>
+          <h3>“比较的价值，是看见选择背后的代价”</h3>
+          <p>欧美日观察不追求推荐“更好的生活方式”，而是呈现每种结构的成本。欧洲的慢、美国的宽、日本的密，各有代价，也各有让人愿意留下的理由。</p>
+          <div class="actions-row">
+            <button class="mini" data-like data-count="93">♥ 喜欢 <span>93</span></button>
+            <button class="mini" data-copy data-url="#voices">复制链接</button>
+            <button class="mini" data-share>分享记录</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">05 / 问答</p>
+        <h2 id="faqTitle">关于欧美日常见疑问</h2>
+        <p>以下问答整理了读者在欧美日主题下最常提出的问题，点击标题即可展开。</p>
+      </div>
+      <div class="acc" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">欧美日三地的生活方式差异，最先体现在哪里？<span class="plus">＋</span></button>
+          <div class="acc-panel"><p>最先体现在时间安排与空间密度上。欧洲城市把停留时间做长，美国把单次采购做宽，日本把购买频次做高。理解这三点，再看欧美日的其他差异会顺很多。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">做欧美日主题内容，怎样避免写成浮于表面的游记？<span class="plus">＋</span></button>
+          <div class="acc-panel"><p>建议每条内容都落到“机制”层面：价格为什么这样定、动线为什么这样设计、服务为什么这样表达。欧美日的观察如果要可信，就不能只停留在氛围描写。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">三地的消费趋势，有哪些正在趋同的方向？<span class="plus">＋</span></button>
+          <div class="acc-panel"><p>社区化的小型商业、对本地供应链的偏好、以及数字化预约与到店体验的结合，是欧美日近期比较明显的趋同点。差异仍在，但边界在变模糊。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">如何参与欧美日的观察与投稿？<span class="plus">＋</span></button>
+          <div class="acc-panel"><p>可在本页订阅区块留下邮箱，我们会在每月整理选题。也可以使用页面内的分享与复制链接功能，把现场记录发给编辑团队。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <p class="kicker" style="color:#ffcf9a">06 / 订阅</p>
+          <h2 id="joinTitle">订阅欧美日月度观察</h2>
+          <p>每月一封邮件，包含欧洲、美国、日本三地各一条城市观察、一份主题书单与一组现场照片说明。不推销，不发广告，随时可退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" name="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>欧美日</h3>
+        <p>欧美日是一个持续记录欧洲、美国、日本三地生活方式与消费趋势的观察型品牌。我们相信，把差异讲清楚，比给出结论更有用。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#observe">欧美日观察</a></li>
+          <li><a href="#cards">欧美日图鉴</a></li>
+          <li><a href="#table">消费对照</a></li>
+          <li><a href="#voices">现场声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">月度订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络</h3>
+        <ul>
+          <li><a href="mailto:hello@euusjp-observe.example">hello@euusjp-observe.example</a></li>
+          <li>周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美日 · 全球生活方式观察</span>
+      <span>本站内容基于三地现场记录整理，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">分享欧美日观察</h3>
+    <p id="modalText">已为你准备好分享信息，可复制到任意渠道，让更多朋友看到这条欧美日现场记录。</p>
+    <button class="btn btn-primary" id="modalCopy">复制分享文案</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+  window.addEventListener('scroll', function(){
+    var links = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+    var pos = window.scrollY + 130;
+    var current = '';
+    links.forEach(function(l){
+      var target = document.querySelector(l.getAttribute('href'));
+      if(target && target.offsetTop <= pos) current = l.getAttribute('href');
+    });
+    links.forEach(function(l){
+      if(l.getAttribute('href') === current) l.classList.add('active');
+      else l.classList.remove('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选与搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var status = document.getElementById('filterStatus');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchText = !q || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      if(matchTag && matchText){
+        card.style.display = '';
+        count++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    status.textContent = count > 0
+      ? '当前展示 ' + count + ' 条欧美日图鉴。'
+      : '没有找到匹配的欧美日条目，试试更换关键词或筛选条件。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+      btn.setAttribute('aria-pressed', btn.classList.contains('liked') ? 'true' : 'false');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.innerHTML = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，可随时回看这条欧美日条目');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  // 分享弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalCopy = document.getElementById('modalCopy');
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.list-card');
+      var title = card ? card.querySelector('h3').textContent : '欧美日观察';
+      document.getElementById('modalText').textContent = '分享内容：' + title + '——来自欧美日全球生活方式观察。';
+      modalMask.classList.add('show');
+      modalCopy.focus();
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  modalCopy.addEventListener('click', function(){
+    var text = document.getElementById('modalText').textContent + ' ' + location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast('分享文案已复制'); });
+    } else {
+      showToast('分享文案：' + text);
+    }
+    modalMask.classList.remove('show');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.plus').textContent = open ? '－' : '＋';
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期欧美日月度观察将发送至 ' + v;
+    emailInput.value = '';
+    showToast('已加入欧美日月度观察订阅');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
